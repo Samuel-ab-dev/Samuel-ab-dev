@@ -139,7 +139,7 @@ Projeto de microsserviços para gerenciamento de usuários, tarefas e notificaç
 
 ## Contato
 
-[LinkedIn](www.linkedin.com/in/samuel-anselmo)
+[LinkedIn](https://www.linkedin.com/in/samuel-anselmo/)
 
 Email: samuelanselmo.dev@gmail.com
 
